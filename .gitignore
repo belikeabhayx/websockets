@@ -1,0 +1,36 @@
+# Ignore operating system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Ignore Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Ignore build outputs
+bin/
+obj/
+Debug/
+Release/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.ilk
+*.log
+
+# Ignore common dependencies and environment files
+node_modules/
+dist/
+.env
+*.env
+
+# Ignore editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
